@@ -8,6 +8,7 @@ To toggle between light and dark mode.
 ## [Logo](/c-uliano/react-frontend-components/blob/main/src/components/Logo/README.md)
 Component for the logo.
 
-## NavLink
+## [NavLink](/c-uliano/react-frontend-components/blob/main/src/components/NavLink/README.md)
+To control the links in the navigation menu.
 
 ## Header
