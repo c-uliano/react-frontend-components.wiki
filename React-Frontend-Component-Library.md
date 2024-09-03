@@ -12,3 +12,4 @@ Component for the logo.
 To control the links in the navigation menu.
 
 ## [Header](/c-uliano/react-frontend-components/blob/main/src/components/Header/README.md)
+Houses the `Logo`, `ColorTheme`, and `NavLink`
