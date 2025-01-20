@@ -16,3 +16,6 @@ Houses the `Logo`, `ColorTheme`, and `NavLink`
 
 ## [Button](/c-uliano/react-frontend-components/blob/main/src/components/Button/README.md)
 Universal Button
+
+## [Hero](/c-uliano/react-frontend-components/blob/main/src/components/Hero/README.md)
+Hero page header, with `Button` nested inside
